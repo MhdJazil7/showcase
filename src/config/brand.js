@@ -1,6 +1,6 @@
 /**
  * Central Portfolio Configuration
- * Customize brand names, cities, contact channels, and INR formatting here.
+ * Tailored for Kerala client presentations (Kochi, Trivandrum, Calicut, Thrissur).
  */
 
 export const PORTFOLIO_DEMOS = [
@@ -11,8 +11,8 @@ export const PORTFOLIO_DEMOS = [
     shortLabel: 'Interior Design',
     mobileLabel: 'Interior',
     brandName: 'Kaira & Co.',
-    tagline: 'Spatial Architecture & Interior Consultancy',
-    city: 'Mumbai · New Delhi · Goa',
+    tagline: 'Home & Commercial Interior Consultancy',
+    city: 'Kochi · Trivandrum · Calicut',
     accentColor: '#8E6A45',
   },
   {
@@ -22,8 +22,8 @@ export const PORTFOLIO_DEMOS = [
     shortLabel: 'Study Abroad',
     mobileLabel: 'Abroad',
     brandName: 'Meridian Scholars',
-    tagline: 'Global University Admissions & Visa Advisory',
-    city: 'Bengaluru · Kochi · London',
+    tagline: 'Global Admissions & Visa Guidance',
+    city: 'Kochi · Calicut · Trivandrum',
     accentColor: '#10213D',
   },
   {
@@ -33,8 +33,8 @@ export const PORTFOLIO_DEMOS = [
     shortLabel: 'Dental Clinic',
     mobileLabel: 'Dental',
     brandName: 'Alba Dental',
-    tagline: 'Microscopic Restorative & Cosmetic Dentistry',
-    city: 'Indiranagar · Bandra West',
+    tagline: 'Gentle Cosmetic & Implant Dentistry',
+    city: 'Panampilly Nagar, Kochi · Kowdiar, Trivandrum',
     accentColor: '#153B33',
   },
   {
@@ -44,15 +44,15 @@ export const PORTFOLIO_DEMOS = [
     shortLabel: 'Luxury Salon',
     mobileLabel: 'Salon',
     brandName: 'Solène House',
-    tagline: 'Hair Couture, Botanical Skin & Bridal Lounge',
-    city: 'Juhu · Khan Market',
+    tagline: 'Hair Styling, Skin Care & Bridal Studio',
+    city: 'Kochi · Calicut · Trivandrum',
     accentColor: '#B65B43',
   },
 ]
 
 export const AGENCY_CONTACT = {
   email: 'hello@bespokeweb.in',
-  phone: '+91 98765 43210',
+  phone: '+91 98470 12345',
   year: '2026',
 }
 
